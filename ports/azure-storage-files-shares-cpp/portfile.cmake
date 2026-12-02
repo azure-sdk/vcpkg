@@ -4,8 +4,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Azure/azure-sdk-for-cpp
-    REF "azure-storage-files-shares_${VERSION}"
-    SHA512 db29383dc057fafd76fd6f1ef0af5f6dc280b8d52213cc6e41611380f5db8a040faa0c95b12358e5209ca49003f5ac458c4314ebc6e33ded92cc053f53a7c8b0
+    REF 419da1114cb92446d96146e1af39643814b02652
+    SHA512 9bf214307fb02fe5333fe74266653ca9cd0801fc1cfa0be0bf90cf1ac4c23b85588e3d2fa12da34de4b48c19af11a75e2bb0325a8ff68c50570b34242b182a7b
     HEAD_REF main
 )
 
