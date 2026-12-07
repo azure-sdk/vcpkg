@@ -4,8 +4,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Azure/azure-sdk-for-cpp
-    REF "azure-messaging-eventhubs-checkpointstore-blob_${VERSION}"
-    SHA512 78e53b1c355b83bd1fee9b7344939000e83b809a82794cddee4bf3b795bdab685b4e7d463385d2f1b408925dbc19bbba41b36771a570fe2802b91f48c183317c
+    REF 33d074c385d3aa2a7cdba09eeac5c95620e7090a
+    SHA512 a8f5d51a8b190df561b0f8b257002cdb8c3979e86203eafe6f764554a31cda97f5c5d15da1aaaf9a4d367b7f47917a8f5b91d1e3c981c0c45d44e84fd91c4c06
     HEAD_REF main
 )
 
