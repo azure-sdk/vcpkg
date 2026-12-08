@@ -4,8 +4,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Azure/azure-sdk-for-cpp
-    REF "azure-core_${VERSION}"
-    SHA512 a6124b7495a3059cb25fea60d7a64c94bd54e459977b7af8faf93b61ac3d50a6ab8d72ee0aa9819929f3b236aa9340abfc4dcb3ab1315fc18f6f701c6c3bf223
+    REF d0b27df9e29e5d0317af7ab92698a8d3bb1170f4
+    SHA512 e35e3d323f5a2ea704d08a5d581b2cdf781dab675c6f033137a2e507bff5192eea734f41afd137952166b3e60782b1cc975474e18994ae1a4bf7c71f6001679c
     HEAD_REF main
 )
 
