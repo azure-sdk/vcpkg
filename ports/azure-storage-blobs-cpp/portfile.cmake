@@ -4,8 +4,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Azure/azure-sdk-for-cpp
-    REF "azure-storage-blobs_${VERSION}"
-    SHA512 682c73e506c1fb8b61ffc0f5dba07b621dd475af404acb92af8e82786c7882ac085bf3248e8c3e0c18491f92415476f98f85adfe11f62b346053507990e1b280
+    REF a744a046cea344a95b4a0dbfac60c9bc293966ef
+    SHA512 af5b3a2dccc8c4af6fcac2e5fa4d50f482f4503daf2a2511efc33fcbf1dffffc71e4f980818c020b0a81b01ab1a51be71d8e08ad575af09be59694a7b9ffb31b
     HEAD_REF main
 )
 
