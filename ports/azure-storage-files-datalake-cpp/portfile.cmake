@@ -4,8 +4,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Azure/azure-sdk-for-cpp
-    REF "azure-storage-files-datalake_${VERSION}"
-    SHA512 8cd4680f7bbbe233431a755534972490d85a49cacbeb508c5013df28be6bc21df84d040001be962b472d4046c01e03b9f4345944e17d0c801a713df8c0a890cb
+    REF 002705031be07b624fa94e8a9f2f931ee5ee3126
+    SHA512 cc02ffdcacfd766f76fd9f5c11373f974b0aa6b57ee860ba289fb6b8677d0a2df896d653b69350bf3fe18aeca9dcb5e6d3c425c8a8b31de387e58b6d88a1d26f
     HEAD_REF main
 )
 
