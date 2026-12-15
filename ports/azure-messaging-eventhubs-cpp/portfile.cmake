@@ -4,8 +4,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Azure/azure-sdk-for-cpp
-    REF "azure-messaging-eventhubs_${VERSION}"
-    SHA512 d87c312124630d90f192e0448f0d3df2fd7b9198842bc1164e9972585222a1c73dfa44d5c0ca113a25cced84022f79f5b3e07213f9b93217a85bbc019c23fddd
+    REF 1f8e44b1ee6df44aa86a06f28187d7d28028651b
+    SHA512 b7c9e9cb949ce7a740e442aff2e2f8d795a0627e6a9c798b2ec45ccaf94b86db2800f4ee6f915bd5c61eca99a80326cf0d209058d091e159d2c426d842c4e8a4
     HEAD_REF main
 )
 
