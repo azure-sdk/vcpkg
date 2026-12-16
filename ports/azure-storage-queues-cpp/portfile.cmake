@@ -4,8 +4,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO Azure/azure-sdk-for-cpp
-    REF "azure-storage-queues_${VERSION}"
-    SHA512 bac09f251b5cb9a6da895a6b11dfc8cfbcfa4d91380b9165f2d7f764dcc96d6d86286e2b7be1aa81fb47ebcaab5951e14f8010c943b81c74e1ee7a8d5ce2ef3c
+    REF 2fb570f2c949120af94c458bbaa14ebab5823158
+    SHA512 bd233e08e00bed0a06962d86c541e943faa31c2f8d2f66a73475a05cd23158f31b00266221f45fc4f2a20adefdf5dffb41bbdf5cb1f23f95b0af928633276533
     HEAD_REF main
 )
 
